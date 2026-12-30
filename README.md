@@ -4,8 +4,8 @@ A learning tracker for your courses, videos, notes and quizzes.
 
 | Your computer | Download |
 |---|---|
-| **Mac** | [Skillify.dmg](https://github.com/kheraridham128-cmyk/skillify/releases/latest/download/Skillify.dmg) |
-| **Windows** | [Skillify-Setup.exe](https://github.com/kheraridham128-cmyk/skillify/releases/latest/download/Skillify-Setup.exe) |
+| **Mac** | [Skillify-2.0.4.dmg](https://github.com/kheraridham128-cmyk/skillify/releases/download/v2.0.4/Skillify-2.0.4.dmg) |
+| **Windows** | [Skillify-Setup-2.0.4.exe](https://github.com/kheraridham128-cmyk/skillify/releases/download/v2.0.4/Skillify-Setup-2.0.4.exe) |
 
 You don't need to install anything else. Skillify updates itself after that.
 
